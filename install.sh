@@ -17,7 +17,7 @@ fi
 
 # Clone repo temporarily
 echo "📥 Downloading source code..."
-git clone --depth 1 https://github.com/hemanthsingh003/mail-cli.git "$TMP_DIR"
+git clone --depth 1 --branch master https://github.com/hemanthsingh003/mail-cli.git "$TMP_DIR"
 cd "$TMP_DIR"
 
 # Build and install
@@ -37,4 +37,4 @@ echo ""
 echo "To verify installation run:    mail-cli --version"
 echo "To send an email run:        mail-cli send --to email@example.com --subject \"Hello\" --body \"Message\""
 echo "To test your setup run:      mail-cli test"
-echo "To uninstall run:            curl -fsSL https://raw.githubusercontent.com/hemanthsingh003/mail-cli/main/uninstall.sh | bash"
+echo "To uninstall run:            curl -fsSL https://raw.githubusercontent.com/hemanthsingh003/mail-cli/master/uninstall.sh | bash"

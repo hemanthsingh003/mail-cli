@@ -19,13 +19,13 @@ A secure, cross-platform command line email client written in Rust.
 Copy and paste this into your terminal:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/hemanthsingh003/mail-cli/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/hemanthsingh003/mail-cli/master/install.sh | bash
 ```
 
 ### Windows PowerShell (Run as Administrator)
 
 ```powershell
-irm https://raw.githubusercontent.com/hemanthsingh003/mail-cli/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/hemanthsingh003/mail-cli/master/install.ps1 | iex
 ```
 
 ## Uninstall
@@ -34,12 +34,12 @@ irm https://raw.githubusercontent.com/hemanthsingh003/mail-cli/main/install.ps1 
 
 **Unix/macOS/Linux:**
 ```bash
-curl -fsSL https://raw.githubusercontent.com/hemanthsingh003/mail-cli/main/uninstall.sh | bash
+curl -fsSL https://raw.githubusercontent.com/hemanthsingh003/mail-cli/master/uninstall.sh | bash
 ```
 
 **Windows PowerShell:**
 ```powershell
-irm https://raw.githubusercontent.com/hemanthsingh003/mail-cli/main/uninstall.ps1 | iex
+irm https://raw.githubusercontent.com/hemanthsingh003/mail-cli/master/uninstall.ps1 | iex
 ```
 
 ### Manual uninstall

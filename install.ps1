@@ -14,7 +14,7 @@ try {
 
     # Clone repo temporarily
     Write-Host "📥 Downloading source code..."
-    git clone --depth 1 https://github.com/hemanthsingh003/mail-cli.git $tmpDir
+    git clone --depth 1 --branch master https://github.com/hemanthsingh003/mail-cli.git $tmpDir
     Set-Location $tmpDir
 
     # Build and install
@@ -34,7 +34,7 @@ try {
     Write-Host "To verify installation run:    mail-cli --version"
     Write-Host "To send an email run:        mail-cli send --to email@example.com --subject `"Hello`" --body `"Message`""
     Write-Host "To test your setup run:      mail-cli test"
-    Write-Host "To uninstall run:            irm https://raw.githubusercontent.com/hemanthsingh003/mail-cli/main/uninstall.ps1 | iex"
+    Write-Host "To uninstall run:            irm https://raw.githubusercontent.com/hemanthsingh003/mail-cli/master/uninstall.ps1 | iex"
 }
 finally {
     Remove-Item -Recurse -Force $tmpDir -ErrorAction SilentlyContinue

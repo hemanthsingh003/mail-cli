@@ -1,4 +1,4 @@
-use anyhow::{Context, Result};
+use anyhow::Result;
 use std::io::Write;
 
 pub async fn setup_credentials() -> Result<(String, String, String)> {

@@ -26,6 +26,8 @@ try {
     Write-Host "🔐 Starting authentication..."
     Write-Host ""
 
+    # Run login with console input
+    $null = $Host.UI.RawUI.ReadKey("NoEcho,IncludeKeyDown")
     mail-cli login
 
     Write-Host ""

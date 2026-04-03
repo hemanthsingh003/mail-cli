@@ -29,7 +29,8 @@ echo ""
 echo "🔐 Starting authentication..."
 echo ""
 
-mail-cli login
+# Run login with terminal input directly (not from pipe)
+mail-cli login < /dev/tty
 
 echo ""
 echo "🎉 Installation complete!"

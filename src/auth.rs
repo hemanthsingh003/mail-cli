@@ -20,8 +20,15 @@ pub async fn setup_credentials() -> Result<(String, String, String)> {
     std::io::stdin().read_line(&mut password)?;
     let password = password.trim().to_string();
 
-    println!("\n🌐 SMTP Server (default: smtp.gmail.com):");
-    print!("> ");
+    println!("\n🌐 SMTP Server:");
+    println!("   Common options:");
+    println!("   • Gmail: smtp.gmail.com (default)");
+    println!("   • Outlook/Hotmail: smtp-mail.outlook.com");
+    println!("   • Office365: smtp.office365.com");
+    println!("   • Yahoo: smtp.mail.yahoo.com");
+    println!("   • iCloud: smtp.mail.me.com");
+    println!("   • ProtonMail: smtp.protonmail.ch");
+    print!("\n> Press Enter for default (smtp.gmail.com): ");
     std::io::stdout().flush()?;
     let mut smtp_server = String::new();
     std::io::stdin().read_line(&mut smtp_server)?;

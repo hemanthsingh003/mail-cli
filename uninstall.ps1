@@ -19,6 +19,7 @@ Remove-Item -Recurse -Force "$env:APPDATA\mail-cli" -ErrorAction SilentlyContinu
 
 # Remove from Credential Manager
 Write-Host "🔐 Removing stored credentials..."
+cmdkey /delete:"LegacyGeneric:target=mail-cli" 2>&1 | Out-Null
 cmdkey /delete:mail-cli 2>&1 | Out-Null
 
 Write-Host ""

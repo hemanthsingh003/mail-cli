@@ -115,6 +115,20 @@ mail-cli login
 - Config file permissions set to 0600 (read/write only for owner)
 - No plaintext logging of credentials or email content
 
+## Supported Email Providers
+
+| Provider | SMTP Server | Port |
+|----------|-------------|------|
+| Gmail | smtp.gmail.com | 587 |
+| Outlook / Hotmail | smtp-mail.outlook.com | 587 |
+| Office 365 | smtp.office365.com | 587 |
+| Yahoo Mail | smtp.mail.yahoo.com | 587 |
+| iCloud | smtp.mail.me.com | 587 |
+| ProtonMail | smtp.protonmail.ch | 587 |
+| SendGrid | smtp.sendgrid.net | 587 |
+
+All providers require an **App Password** (enable 2FA first on your account).
+
 ## Build from source
 
 ```bash
